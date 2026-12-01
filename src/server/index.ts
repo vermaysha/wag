@@ -1,4 +1,4 @@
-import { logger } from '@/logger';
+import { logger, VERBOSE_FETCH } from '@/logger';
 import { openapi } from '@elysiajs/openapi';
 import { file } from 'bun';
 import { Elysia, t } from 'elysia';
@@ -69,7 +69,7 @@ const app = new Elysia()
             timestamp: new Date().toISOString(),
           }),
           signal: AbortSignal.timeout(1000 * 15),
-          verbose: true,
+          verbose: VERBOSE_FETCH,
         });
 
         if (!response.ok) {

@@ -1,4 +1,5 @@
 import { DB_PATH } from '@/config';
+import { VERBOSE_FETCH } from '@/logger';
 import { Boom } from '@hapi/boom';
 import { Mutex } from 'async-mutex';
 import {
@@ -1045,7 +1046,7 @@ export class WhatsAppSession extends EventEmitter<WhatsAppSessionEvents> {
             'X-Timestamp': new Date().toISOString(),
           },
           body: body,
-          verbose: true,
+          verbose: VERBOSE_FETCH,
         });
 
         if (!response.ok) {
