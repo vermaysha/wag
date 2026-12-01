@@ -1,4 +1,4 @@
-import { MAX_SESSIONS } from '@/config';
+import { AUTO_CONNECT_ON_STARTUP, MAX_SESSIONS } from '@/config';
 import { db } from '@/db';
 import { logger } from '@/logger';
 import type { WAConnectionState } from 'baileys';
@@ -65,7 +65,8 @@ export class SessionManager {
           this.sessions.set(conn.id, session);
           this.attachSessionEventListeners(session);
 
-          // Auto-connect authenticated sessions
+          if (!AUTO_CONNECT_ON_STARTUP) continue;
+
           logger.info(
             `[SessionManager] Auto-reconnecting session ${conn.id}...`,
           );
@@ -84,7 +85,9 @@ export class SessionManager {
       }
 
       logger.info(
-        `[SessionManager] Loaded ${this.sessions.size} active sessions`,
+        AUTO_CONNECT_ON_STARTUP
+          ? `[SessionManager] Loaded ${this.sessions.size} active sessions`
+          : `[SessionManager] Loaded ${this.sessions.size} sessions (auto-connect disabled via AUTO_CONNECT_ON_STARTUP=false)`,
       );
     } catch (err) {
       logger.error(

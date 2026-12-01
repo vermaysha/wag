@@ -77,11 +77,12 @@ Aplikasi akan berjalan di `http://localhost:3000` (atau port yang dikonfigurasi)
 
 Konfigurasi dilakukan melalui environment variable:
 
-| Variable       | Deskripsi                           | Default        |
-| -------------- | ----------------------------------- | -------------- |
-| `PORT`         | Port server                         | `3000`         |
-| `DB_PATH`      | Direktori penyimpanan data          | `session_data` |
-| `MAX_SESSIONS` | Maksimal jumlah sesi yang diizinkan | `100`          |
+| Variable                  | Deskripsi                                                                                                       | Default        |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------- | -------------- |
+| `PORT`                    | Port server                                                                                                     | `3000`         |
+| `DB_PATH`                 | Direktori penyimpanan data                                                                                      | `session_data` |
+| `MAX_SESSIONS`            | Maksimal jumlah sesi yang diizinkan                                                                             | `100`          |
+| `AUTO_CONNECT_ON_STARTUP` | Otomatis connect semua sesi tersimpan saat startup. Jika `false`, sesi dinyalakan via `POST /connections/start` | `true`         |
 
 ---
 
