@@ -1,4 +1,4 @@
-import { logger } from '@/logger';
+import { logger, VERBOSE_FETCH } from '@/logger';
 import { SessionManager } from '@/whatsapp/session-manager';
 import { DB_PATH } from '@/config';
 import { Elysia, t } from 'elysia';
@@ -137,7 +137,7 @@ export const connections = new Elysia({
                 data: { deviceId: body.deviceId },
               }),
               signal: AbortSignal.timeout(15000), // 15 seconds timeout
-              verbose: true,
+              verbose: VERBOSE_FETCH,
             });
 
             if (!res.ok) {
