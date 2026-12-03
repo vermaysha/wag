@@ -63,7 +63,7 @@
     "baileys": "^7.0.0-rc14",
     "croner": "^10.0.1",
     "elysia": "^1.4.32",
-    "jimp": "^1.6.1",
+    "jimp": "^2.2.2",
     "libphonenumber-js": "^1.13.17",
     "link-preview-js": "^6.0.0",
     "qs": "^6.17.1",
