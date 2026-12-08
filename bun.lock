@@ -13,7 +13,7 @@
         "elysia": "^1.4.32",
         "jimp": "^1.6.1",
         "libphonenumber-js": "^1.13.17",
-        "link-preview-js": "^6.0.0",
+        "link-preview-js": "^6.0.1",
         "qs": "^6.17.1",
         "readeof": "^1.1.0",
         "rotating-file-stream": "^3.2.10",
@@ -395,7 +395,7 @@
 
     "libsignal": ["libsignal@6.0.0", "", { "dependencies": { "curve25519-js": "^0.0.4", "protobufjs": "^7.5.5" } }, "sha512-d/5V3YFtDljbFMufz4ncyUYGYhJl+vzAe+c2EFFBQ6bz1h8Q3IOMEGXYMzlibU60I+e8GagMMpji18iez3P1hA=="],
 
-    "link-preview-js": ["link-preview-js@6.0.0", "", { "dependencies": { "cheerio": "1.0.0-rc.11", "undici": "^8.6.0" } }, "sha512-B179CCQFcpQUiK9boL00geYdaIKxv7uSi5JoVJvbD6jPHzPLjtLVqnntH/Gmngux8d2Row+fkNoxvEXEYfJPBA=="],
+    "link-preview-js": ["link-preview-js@6.0.1", "", { "dependencies": { "cheerio": "1.0.0-rc.11", "undici": "^8.6.0" } }, "sha512-9NChKRQz2spKgtKlkYkW1VsGzp66EPetAmCebE7uRlTOQagbus69gzwNSK21FOYFOt25cpjVGgpNSnL5xpdwTQ=="],
 
     "lint-staged": ["lint-staged@17.6.3", "", { "dependencies": { "picomatch": "^4.0.7", "string-argv": "^0.4.0", "tinyexec": "^1.4.0" }, "optionalDependencies": { "yaml": "^2.9.1" }, "bin": { "lint-staged": "bin/lint-staged.js" } }, "sha512-MuBskhLFmGK37UlEVMRS5GrMEE3lDZsnCuI9jF0zlxJ+sTSeNiTKaPcx3ewVmAHYXQmrQZapeVuC1RMpDARWsQ=="],
 
