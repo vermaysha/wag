@@ -24,7 +24,7 @@
         "@types/p-queue": "^3.2.1",
         "bun-plugin-tailwind": "^0.1.2",
         "husky": "^9.1.7",
-        "lint-staged": "^17.6.3",
+        "lint-staged": "^17.7.0",
         "pino-pretty": "^13.2.0",
         "prettier": "^3.10.1",
         "prettier-plugin-organize-imports": "^4.3.0",
@@ -397,7 +397,7 @@
 
     "link-preview-js": ["link-preview-js@6.0.0", "", { "dependencies": { "cheerio": "1.0.0-rc.11", "undici": "^8.6.0" } }, "sha512-B179CCQFcpQUiK9boL00geYdaIKxv7uSi5JoVJvbD6jPHzPLjtLVqnntH/Gmngux8d2Row+fkNoxvEXEYfJPBA=="],
 
-    "lint-staged": ["lint-staged@17.6.3", "", { "dependencies": { "picomatch": "^4.0.7", "string-argv": "^0.4.0", "tinyexec": "^1.4.0" }, "optionalDependencies": { "yaml": "^2.9.1" }, "bin": { "lint-staged": "bin/lint-staged.js" } }, "sha512-MuBskhLFmGK37UlEVMRS5GrMEE3lDZsnCuI9jF0zlxJ+sTSeNiTKaPcx3ewVmAHYXQmrQZapeVuC1RMpDARWsQ=="],
+    "lint-staged": ["lint-staged@17.7.0", "", { "dependencies": { "picomatch": "^4.0.7", "string-argv": "^0.4.0", "tinyexec": "^1.4.0" }, "optionalDependencies": { "yaml": "^2.9.1" }, "bin": { "lint-staged": "bin/lint-staged.js" } }, "sha512-Sd6NxkMgy7tSRicpCTSUWxnE6gIdAdaZvHGqo/AVlhkosx5YbN+TGAY5Vz8qMn/4KKTceXRQidrkYd6paMybRw=="],
 
     "long": ["long@5.3.2", "", {}, "sha512-mNAgZ1GmyNhD7AuqnTG3/VQ26o760+ZYBPKjPvugO8+nLbYfX6TVpJPseBvopbdY+qpZ/lKUnmEc1LeZYS3QAA=="],
 
